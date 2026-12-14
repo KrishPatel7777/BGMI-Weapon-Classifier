@@ -9,9 +9,6 @@ __pycache__/
 dataset/
 test_images/
 
-screenshots/
-i2.jpg
-
 models/*
 !models/bgmi_efficientnetb0_dense512_90split_augmented.keras
 
