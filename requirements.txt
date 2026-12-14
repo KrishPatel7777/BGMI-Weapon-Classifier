@@ -1,0 +1,9 @@
+tensorflow>=2.20,<2.21
+numpy
+pandas
+Pillow
+opencv-python
+scikit-learn
+matplotlib
+tqdm
+streamlit
