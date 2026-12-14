@@ -43,14 +43,17 @@ The selected model is Experiment 10, an EfficientNetB0-based architecture.
 ```text
 BGMI-Weapon-Classifier/
 │
+├── screenshots/
+│   └── i2.jpg
+│
 ├── models/
 │   └── bgmi_efficientnetb0_dense512_90split_augmented.keras
 │
 ├── src/
 │   ├── class_names.py
 │   ├── category_names.py
-│   ├── predict.py
 │   ├── preprocessing.py
+│   ├── predict.py
 │   ├── train.py
 │   ├── evaluate.py
 │   └── evaluate_test_images.py
